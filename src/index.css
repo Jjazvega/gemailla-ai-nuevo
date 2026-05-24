@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-sans: 'Inter', sans-serif;
+    --font-display: 'Inter', sans-serif;
+
+    /* Luxury Dark Mode - Matte Black & Executive Gold */
+    --background: 0 0% 2%;
+    --foreground: 45 15% 94%;
+    --card: 0 0% 4%;
+    --card-foreground: 45 15% 94%;
+    --popover: 0 0% 4%;
+    --popover-foreground: 45 15% 94%;
+    --primary: 45 96% 38%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 0 0% 7%;
+    --secondary-foreground: 45 15% 94%;
+    --muted: 0 0% 8%;
+    --muted-foreground: 0 0% 65%;
+    --accent: 45 40% 35%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 45 56% 53%;
+    --input: 0 0% 10%;
+    --ring: 45 56% 53%;
+    --chart-1: 45 56% 53%;
+    --chart-2: 45 40% 40%;
+    --chart-3: 160 55% 42%;
+    --chart-4: 200 65% 48%;
+    --chart-5: 280 55% 52%;
+    --radius: 8px;
+    --sidebar-background: 0 0% 3%;
+    --sidebar-foreground: 45 15% 94%;
+    --sidebar-primary: 45 56% 53%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 45 40% 35%;
+    --sidebar-accent-foreground: 45 15% 94%;
+    --sidebar-border: 45 30% 20%;
+    --sidebar-ring: 45 56% 53%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+}
+
+/* Custom scrollbar - Dark mode only */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: hsl(0 0% 6%);
+}
+::-webkit-scrollbar-thumb {
+  background: hsl(0 0% 20%);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(45 56% 53%);
+}

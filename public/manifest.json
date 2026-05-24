@@ -1,0 +1,27 @@
+{
+  "name": "GEMAILLA AI — Inteligencia Financiera",
+  "short_name": "GEMAILLA AI",
+  "description": "Plataforma de inteligencia financiera y fiscal para empresas mexicanas.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050505",
+  "theme_color": "#D4AF37",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "https://media.base44.com/images/public/69fce98d550c37301c73846e/e5cbe6eb2_logosinfondo2.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://media.base44.com/images/public/69fce98d550c37301c73846e/e5cbe6eb2_logosinfondo2.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["finance", "business", "productivity"],
+  "lang": "es-MX",
+  "scope": "/"
+}
